@@ -25,6 +25,11 @@ using namespace std::literals;
 
 namespace logger = SKSE::log;
 
+namespace stl
+{
+	using namespace SKSE::stl;
+}
+
 namespace util
 {
 	using SKSE::stl::report_and_fail;
@@ -32,4 +37,10 @@ namespace util
 
 #define DLLEXPORT __declspec(dllexport)
 
-#include "Plugin.h"
+#ifdef SKYRIM_AE
+#   define OFFSET(se, ae) ae
+#else
+#   define OFFSET(se, ae) se
+#endif
+
+#include "Version.h"

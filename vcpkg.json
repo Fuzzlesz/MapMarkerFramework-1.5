@@ -5,6 +5,7 @@
   "dependencies": [
     "boost-stl-interfaces",
     "fmt",
+    "clib-util",
     "rsm-binary-io",
     "spdlog",
     "xbyak",

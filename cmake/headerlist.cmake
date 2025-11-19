@@ -1,0 +1,23 @@
+set(headers ${headers}
+	include/IUI/API.h
+	include/MMF/Interfaces.h
+	include/MMF/Stubs.h
+	src/MMF/MapMarkerInterface.h
+	src/PCH/PCH.h
+	src/RE/Offset.Ext.h
+	src/RE/SpecialMarkerData.h
+	src/SWF/ActionGenerator.h
+	src/SWF/SWFOutputStream.h
+	src/SWF/TagFactory.h
+	src/Util/FormUtil.h
+	src/Util/GFxUtil.h
+	src/Util/MapMarkerUtil.h
+	src/main/DiscoveryMusicManager.h
+	src/main/ImportData.h
+	src/main/ImportManager.h
+	src/main/LocalMapManager.h
+	src/main/MapConfigLoader.h
+	src/main/Patch.h
+	src/main/Settings.h
+	src/main/VendorManager.h
+)

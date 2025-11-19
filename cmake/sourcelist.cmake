@@ -1,0 +1,19 @@
+set(sources ${sources}
+	src/MMF/MapMarkerInterface.cpp
+	src/PCH/PCH.cpp
+	src/SWF/ActionGenerator.cpp
+	src/SWF/SWFOutputStream.cpp
+	src/SWF/TagFactory.cpp
+	src/Util/FormUtil.cpp
+	src/Util/GFxUtil.cpp
+	src/Util/MapMarkerUtil.cpp
+	src/main/DiscoveryMusicManager.cpp
+	src/main/ImportData.cpp
+	src/main/ImportManager.cpp
+	src/main/LocalMapManager.cpp
+	src/main/MapConfigLoader.cpp
+	src/main/Patch.cpp
+	src/main/SKSEPlugin.cpp
+	src/main/Settings.cpp
+	src/main/VendorManager.cpp
+)

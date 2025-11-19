@@ -11,7 +11,7 @@ void Settings::LoadSettings()
 	CSimpleIniA ini;
 	ini.SetUnicode();
 
-	auto iniPath = fmt::format(R"(.\Data\SKSE\Plugins\{}.ini)"sv, Plugin::NAME);
+	auto iniPath = fmt::format(R"(.\Data\SKSE\Plugins\MapMarkerFramework.ini)"sv);
 	ini.LoadFile(iniPath.data());
 
 	Map.bObscuredUndiscovered = ini.GetBoolValue("Map", "bObscuredUndiscovered", false);
